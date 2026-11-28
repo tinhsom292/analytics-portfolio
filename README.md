@@ -19,9 +19,6 @@ FreshMart Online Grocery is a fictional online grocery business. The project exp
 6. Applications in Finance, Human Resources, Marketing, and ethics
 7. Reflection and APA 7 references
 
-## Add your avatar
-Put a portrait image in this folder at `assets/avatar.jpg`. The home page automatically shows it as a circular profile image. If the file is missing, a photo placeholder appears.
-
 ## Publish with GitHub Pages
 1. Extract the ZIP.
 2. Upload the contents (including `index.html` and the `assets` folder) into the root of your GitHub repository.
